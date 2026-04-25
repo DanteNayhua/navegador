@@ -1,0 +1,130 @@
+/* --- ESTILOS GENERALES --- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffea00fc;
+    color: #333;
+}
+
+/* --- EJERCICIO 1: NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* técnico */
+    align-items: center;            /*  técnico */
+    height: 70px;                   /*  Altura 70px */
+    width: 100%;                    /*  Todo el ancho */
+    background-color: #321d02;      /*  Color de fondo */
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ecf0f1;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;                      /* Requisito técnico: Gap */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #bdc3c7;
+    text-decoration: none;          /* Requisito: Sin subrayado */
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* --- EJERCICIO 3: HERO SECTION --- */
+.hero-section {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    gap: 40px;                      
+    padding: 80px 5%;
+    max-width: 1200px;              /* Sección equilibrada */
+    margin: 0 auto;
+}
+
+.content-left {
+    flex: 2;                        /* Más espacio para el texto */
+}
+
+.content-left h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.btn-cta {
+    padding: 12px 25px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.image-right {
+    flex: 1;                        /* Espacio equilibrado */
+}
+
+.image-simulated {
+    width: 100%;
+    height: 300px;
+    background-color: #ecf0f1;
+    border: 2px dashed #bdc3c7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    
+    background-image: url('restaurante.png');
+    
+    /* 3. Ajuste perfecto al tamaño del cuadro */
+    background-size: cover;      /* Obliga a la imagen a llenar el 100% del cuadro */
+    background-position: center; /* Centra la foto para que no se vea cortada de un lado */
+    background-repeat: no-repeat;/* Evita que la imagen se duplique */
+}
+
+/* --- EJERCICIO 2: GALERÍA --- */
+.gallery-title {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.gallery-container {
+    display: flex;                 /* activa el flex*/
+    flex-wrap: wrap;               /* salto*/
+    justify-content: center;       
+    gap: 25px;                     /* Requisito técnico: Gap */
+    padding: 40px 5%;
+}
+
+.card {
+    width: 200px;                  /* Requisito: Ancho 200px */
+    border: 1px solid #ddd;        /* Requisito: Borde */
+    padding: 20px;                 /* Requisito: Relleno interno */
+    background-color: white;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card button {
+    margin-top: 15px;
+    padding: 8px 15px;
+    border: 1px solid #3498db;
+    background: transparent;
+    color: #3498db;
+    border-radius: 4px;
+    cursor: pointer;
+}
